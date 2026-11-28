@@ -100,6 +100,8 @@ Yes. The skill renders 16:9 by default and 4:5 (1080x1350) or 9:16 (1080x1920) w
 - [A release notes template your clients will actually read](/blog/release-notes-template)
 - [Skills and plugins in Claude Code, and when you need which](/blog/claude-code-plugins-vs-skills)
 - [Explaining a code change to a client who does not code](/blog/explain-code-changes-to-clients)
+- [Choosing an FFmpeg CRF for H.264, with faststart and yuv420p](/blog/ffmpeg-crf)
+- [Turning an MP4 into a GIF with FFmpeg palettegen and paletteuse](/blog/ffmpeg-mp4-to-gif)
 - [All posts](/blog/)
 
 :::

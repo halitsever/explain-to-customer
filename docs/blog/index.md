@@ -1,7 +1,7 @@
 ---
 title: "Guides to Explaining Code Changes to Clients"
 titleTemplate: false
-description: "Guides to explaining code changes to clients: Mermaid sequence and ER diagrams, exporting Mermaid to PNG, release notes templates and product update videos."
+description: "Guides to explaining code changes to clients: Mermaid flowcharts, timelines and sequence diagrams, release notes, FFmpeg video and GIF exports."
 ---
 
 ::: v-pre
@@ -41,5 +41,29 @@ Make a short product explainer video from a pull request: pick the story, captur
 ## [Explaining a code change to a client who does not code](/blog/explain-code-changes-to-clients)
 
 How to explain technical changes to a non-technical client: start from what they see, use their words, show before and after, say what they must do.
+
+## [Writing Mermaid flowcharts: nodes, arrows, decisions and subgraphs](/blog/mermaid-flowchart)
+
+Mermaid flowchart syntax with examples: direction, node shapes, arrows and labels, decisions, subgraphs, the end keyword trap and the Mermaid 12 defaults.
+
+## [Mermaid timelines in Markdown: syntax, sections and colours](/blog/mermaid-timeline)
+
+Mermaid timeline diagram examples for Markdown: periods and events, sections, line breaks, direction, colours, and how to show a client rollout plan.
+
+## [Mermaid Gantt charts: tasks, dependencies, weekends and milestones](/blog/mermaid-gantt-chart)
+
+Mermaid Gantt chart syntax with examples: dateFormat, task metadata, after and until, excluding weekends, milestones, vertical markers and a client plan.
+
+## [Frosted glass panels in CSS, with contrast that passes](/blog/glassmorphism-css)
+
+Glassmorphism CSS explained: backdrop-filter blur, translucent fills, borders and gradients, browser support, and keeping text readable at WCAG AA contrast.
+
+## [Turning an MP4 into a GIF with FFmpeg palettegen and paletteuse](/blog/ffmpeg-mp4-to-gif)
+
+Convert MP4 to GIF with FFmpeg: frame rate, scaling, palettegen and paletteuse in one command, dithering options, and a size budget with fallbacks.
+
+## [Choosing an FFmpeg CRF for H.264, with faststart and yuv420p](/blog/ffmpeg-crf)
+
+FFmpeg CRF for H.264 explained: the 0 to 51 scale, why +6 roughly halves the size, presets, a tested size table, and the faststart and yuv420p flags.
 
 :::

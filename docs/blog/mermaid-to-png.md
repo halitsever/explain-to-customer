@@ -112,6 +112,7 @@ SVG for anything that scales, such as web pages and documents that accept it. PN
 - [Writing a Mermaid sequence diagram, from arrows to loops](/blog/mermaid-sequence-diagram)
 - [Getting a Mermaid diagram into Confluence or Google Docs](/blog/mermaid-diagram-confluence-google-docs)
 - [Mermaid entity relationship diagrams, explained by example](/blog/mermaid-er-diagram)
+- [Mermaid timelines in Markdown: syntax, sections and colours](/blog/mermaid-timeline)
 - [All posts](/blog/)
 
 :::
