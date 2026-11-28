@@ -128,6 +128,7 @@ Yes, when they affect the client. A plain limitations line builds more trust tha
 - [Writing a Mermaid sequence diagram, from arrows to loops](/blog/mermaid-sequence-diagram)
 - [From pull request to a short product update video](/blog/product-update-video-from-pull-request)
 - [Explaining a code change to a client who does not code](/blog/explain-code-changes-to-clients)
+- [Mermaid timelines in Markdown: syntax, sections and colours](/blog/mermaid-timeline)
 - [All posts](/blog/)
 
 :::

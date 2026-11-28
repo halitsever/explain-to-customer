@@ -127,7 +127,7 @@ stateDiagram-v2
 
 This is often the right diagram for a client when the change is "orders now have a Cancelled state".
 
-**Flowcharts** show a path with decisions, and start with `flowchart LR` or `flowchart TD`. The skill's own example is a sign-up form: a decision for "All fields valid?", a red field on the No branch and a hint that explains the fix.
+**Flowcharts** show a path with decisions, and start with `flowchart LR` or `flowchart TD`. The [flowchart guide](/blog/mermaid-flowchart) covers the full syntax. The skill's own example is a sign-up form: a decision for "All fields valid?", a red field on the No branch and a hint that explains the fix.
 
 ## Tips
 
@@ -154,6 +154,7 @@ Add a block after the entity name with one attribute per line, type first: CUSTO
 - [Writing a Mermaid sequence diagram, from arrows to loops](/blog/mermaid-sequence-diagram)
 - [Turning a Mermaid diagram into a PNG or SVG file](/blog/mermaid-to-png)
 - [Getting a Mermaid diagram into Confluence or Google Docs](/blog/mermaid-diagram-confluence-google-docs)
+- [Writing Mermaid flowcharts: nodes, arrows, decisions and subgraphs](/blog/mermaid-flowchart)
 - [All posts](/blog/)
 
 :::

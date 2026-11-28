@@ -13,6 +13,12 @@ const posts = [
   ["claude-code-plugins-vs-skills", "Plugins vs skills"],
   ["product-update-video-from-pull-request", "Update video from a PR"],
   ["explain-code-changes-to-clients", "Explain changes to clients"],
+  ["mermaid-flowchart", "Mermaid flowchart"],
+  ["mermaid-timeline", "Mermaid timeline"],
+  ["mermaid-gantt-chart", "Mermaid Gantt chart"],
+  ["glassmorphism-css", "Glassmorphism CSS"],
+  ["ffmpeg-mp4-to-gif", "FFmpeg MP4 to GIF"],
+  ["ffmpeg-crf", "FFmpeg CRF"],
 ];
 
 /** BlogPosting, breadcrumbs and, when the post shows an FAQ, FAQPage data for a blog post. */

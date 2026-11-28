@@ -170,6 +170,7 @@ Wrap the messages in loop label ... end for repetition, and in alt label ... els
 - [Turning a Mermaid diagram into a PNG or SVG file](/blog/mermaid-to-png)
 - [Mermaid entity relationship diagrams, explained by example](/blog/mermaid-er-diagram)
 - [Explaining a code change to a client who does not code](/blog/explain-code-changes-to-clients)
+- [Writing Mermaid flowcharts: nodes, arrows, decisions and subgraphs](/blog/mermaid-flowchart)
 - [All posts](/blog/)
 
 :::
