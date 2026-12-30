@@ -26,7 +26,7 @@ No CI runs on pull requests. Only the Pages deploy runs, on `main`. Before pushi
 - Commit subjects use conventional-commit style, in English, with no body or trailer.
 - Work on a branch and open a PR. The owner merges.
 - Don't add emoji to new text. Code comments are short, one line where possible, and explain why. Format scripts with `npx prettier --write "scripts/**/*.mjs" "templates/scenes/*.{js,css}" "styles/*.json"` from the skill folder.
-- The README follows the owner's template. Leave every image from `halitsever-api.vercel.app` byte-for-byte as it is. Only the `title=` value of `api/repo-title` and the issue wrapper link may be corrected.
+- The README follows the owner's template. Leave every image from `halitsever-api.vercel.app` byte-for-byte as it is. Only the issue wrapper link may be corrected. `assets/readme-banner.webp` replaces the template's icon and `api/repo-title` image, so don't add them back.
 - Style names only describe what inspired them. Don't add logos, trademarks or proprietary fonts.
 
 ## Docs site

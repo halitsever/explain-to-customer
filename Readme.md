@@ -1,10 +1,5 @@
 <p align="center" class="logo-section">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/public/brand/logo-mark-dark.svg">
-  <img src="docs/public/brand/logo-mark.svg" height="80" width="80" alt="explain-to-customer logo"/>
-</picture>
-<br/>
-<img src="https://halitsever-api.vercel.app/api/repo-title?title=Explain%20To%20Customer" alt="Explain To Customer">
+<img src="assets/readme-banner.webp" width="100%" alt="Explain to Customer: Claude Code skill for explainer videos"/>
 
 <p align="center">
 A Claude Code skill that turns a code change, commit range or pull request into a short explainer video, slides and Mermaid diagrams you can send to a client.<br>
