@@ -32,7 +32,7 @@ function postJsonLd(fm: Record<string, any>, url: string) {
       url,
       mainEntityOfPage: url,
       datePublished: fm.date,
-      dateModified: fm.date,
+      dateModified: fm.updated ?? fm.date,
       inLanguage: "en",
       image: `${site}brand/social-preview-1280x640.png`,
       keywords: fm.keyword,
