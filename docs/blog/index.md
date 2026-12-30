@@ -48,7 +48,7 @@ Mermaid flowchart syntax with examples: direction, node shapes, arrows and label
 
 ## [Mermaid timelines in Markdown: syntax, sections and colours](/blog/mermaid-timeline)
 
-Mermaid timeline diagram examples for Markdown: periods and events, sections, line breaks, direction, colours, and how to show a client rollout plan.
+Six Mermaid timeline examples for Markdown with a live editor: pick one, change it, copy the code block. Syntax, sections, colours and the errors that break it.
 
 ## [Mermaid Gantt charts: tasks, dependencies, weekends and milestones](/blog/mermaid-gantt-chart)
 
