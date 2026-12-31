@@ -60,7 +60,7 @@ Glassmorphism CSS explained: backdrop-filter blur, translucent fills, borders an
 
 ## [Turning an MP4 into a GIF with FFmpeg palettegen and paletteuse](/blog/ffmpeg-mp4-to-gif)
 
-Convert MP4 to GIF with FFmpeg: frame rate, scaling, palettegen and paletteuse in one command, dithering options, and a size budget with fallbacks.
+Open a video, mark the part you want and copy the FFmpeg command that turns the MP4 into a GIF, with palette, width, frame rate and loops explained.
 
 ## [Choosing an FFmpeg CRF for H.264, with faststart and yuv420p](/blog/ffmpeg-crf)
 
